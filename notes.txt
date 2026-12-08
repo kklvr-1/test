@@ -1,2 +1,4 @@
 qwertyuiop
 asdfghjkl
+qazwsxedc
+Записано в ветке feature-notes
